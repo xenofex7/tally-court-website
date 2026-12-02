@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tally Court - Racket &amp; rally sport scorekeeper for Apple Watch &amp; iPhone</title>
   <meta name="description" content="Tally Court keeps score for tennis, padel, pickleball, badminton, squash, table tennis and beach volleyball on your Apple Watch and iPhone. Two tap zones, big score, serve indicator, match history.">
+  <meta name="theme-color" content="#080d18">
   <meta property="og:title" content="Tally Court">
   <meta property="og:description" content="Keep score for tennis, padel, pickleball, badminton, squash, table tennis and beach volleyball on your Apple Watch and iPhone.">
   <meta property="og:type" content="website">
@@ -14,7 +15,7 @@
   <meta property="og:image" content="https://xenofex7.github.io/tally-court-website/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Tally Court app on iPhone with home screen and live padel score">
+  <meta property="og:image:alt" content="Tally Court on Apple Watch and iPhone showing a live padel score">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="alternate" type="text/plain" href="llms.txt" title="LLM-readable site info">
   <link rel="canonical" href="https://xenofex7.github.io/tally-court-website/">
@@ -34,89 +35,155 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="wrap">
-    <header class="hero">
-      <img class="mark" src="mark.svg" alt="" width="84" height="84">
-      <h1>Tally Court</h1>
-      <p class="tagline">Keep score for racket &amp; rally sports - on your Apple Watch and iPhone.</p>
-      <div class="btns">
-        <a class="btn store" href="https://apps.apple.com/app/id6776566859">
-          <svg width="17" height="17" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M11.18 8.46c.02-1.49 1.22-2.2 1.27-2.24-.69-1.02-1.77-1.16-2.15-1.18-.92-.09-1.79.54-2.25.54-.46 0-1.18-.53-1.94-.51-1 .01-1.92.58-2.43 1.47-1.04 1.8-.27 4.46.75 5.92.5.71 1.09 1.51 1.86 1.48.75-.03 1.03-.48 1.93-.48.9 0 1.16.48 1.95.46.81-.01 1.32-.73 1.81-1.45.57-.83.81-1.63.82-1.67-.02-.01-1.57-.6-1.59-2.39zM9.7 4.03c.41-.5.69-1.19.61-1.88-.59.02-1.31.39-1.74.89-.38.44-.72 1.15-.63 1.82.66.05 1.34-.33 1.76-.83z"/></svg>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="./">
+        <img src="mark.svg" alt="" width="36" height="36">
+        <span>Tally Court</span>
+      </a>
+      <nav>
+        <a href="#sports">Sports</a>
+        <a href="#features">Features</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section hero">
+      <img class="hero-mark" src="mark.svg" alt="Tally Court app icon" width="104" height="104">
+      <h1>Every point,<br><span class="gradient">right on your wrist.</span></h1>
+      <p class="lead">Tally Court keeps score for seven racket and rally sports. Two big tap zones, a score you can read from the baseline, and no phone needed during the match.</p>
+      <div class="actions">
+        <a class="button button-primary" href="https://apps.apple.com/app/id6776566859">
+          <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M11.18 8.46c.02-1.49 1.22-2.2 1.27-2.24-.69-1.02-1.77-1.16-2.15-1.18-.92-.09-1.79.54-2.25.54-.46 0-1.18-.53-1.94-.51-1 .01-1.92.58-2.43 1.47-1.04 1.8-.27 4.46.75 5.92.5.71 1.09 1.51 1.86 1.48.75-.03 1.03-.48 1.93-.48.9 0 1.16.48 1.95.46.81-.01 1.32-.73 1.81-1.45.57-.83.81-1.63.82-1.67-.02-.01-1.57-.6-1.59-2.39zM9.7 4.03c.41-.5.69-1.19.61-1.88-.59.02-1.31.39-1.74.89-.38.44-.72 1.15-.63 1.82.66.05 1.34-.33 1.76-.83z"/></svg>
           Download on the App Store
         </a>
+        <a class="button button-secondary" href="#sports">See the seven sports</a>
       </div>
-    </header>
+      <p class="meta">Free &middot; No ads &middot; iOS 17 and watchOS 10 or later</p>
+      <img class="phone" src="shots/padel.jpg" alt="Live padel score 40 to 30 with the two colored tap zones and the court card" width="720" height="1564">
+    </section>
 
-    <div class="shots">
-      <img src="shots/home.jpg" alt="All sports on the home screen" width="720" height="1564">
-      <img src="shots/padel.jpg" alt="Live padel score with court" width="720" height="1564">
-      <img src="shots/win.jpg" alt="Match won" width="720" height="1564">
-    </div>
-
-    <div class="card">
-      <p>Two big tap zones, a clear score, a serve indicator and your full match history. <span class="sport tennis">Tennis</span>, padel, pickleball, <span class="sport badminton">badminton</span>, squash, table tennis and beach volleyball all get the same first-class treatment - including the sports most apps barely cover.</p>
-    </div>
-
-    <h2 class="section-title">What it does</h2>
-    <div class="features">
-      <div class="feature">
-        <div class="ico">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="12" cy="12" r="9" fill="#1a75d2"/>
-            <path d="M12 3a9 9 0 0 1 0 18z" fill="#29a866"/>
-          </svg>
+    <section class="section">
+      <div class="split">
+        <div class="split-text">
+          <p class="eyebrow">Watch-first</p>
+          <h2>Built for your wrist.</h2>
+          <p>Start the session when you get to the court and tap left or right for every point. The score and the court card stay on screen even when the display dims, so one glance is enough.</p>
+          <ul>
+            <li>Always-on display keeps the score readable between rallies</li>
+            <li>One workout session covers the whole visit, however many matches you play</li>
+            <li>Live heart rate and calories, saved to Apple Health if you want them</li>
+            <li>Game, set and match point light up the moment they come up</li>
+          </ul>
         </div>
-        <h3>Seven sports, done right</h3>
-        <p>Sets, tiebreaks and no-ad for tennis and padel; points, win-by and cap for badminton, pickleball, squash, table tennis and beach volleyball.</p>
-      </div>
-      <div class="feature">
-        <div class="ico">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#1c1c1e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="7" y="7" width="10" height="10" rx="3"/>
-            <path d="M9.2 7l.4-3h4.8l.4 3M9.2 17l.4 3h4.8l.4-3"/>
-          </svg>
+        <div class="watches">
+          <img class="watch" src="shots/watch-home.png" alt="Tally Court on Apple Watch showing the sport list" width="368" height="448" loading="lazy">
+          <img class="watch" src="shots/watch-score.png" alt="Apple Watch showing a 40 to 15 score with game point and live heart rate" width="368" height="448" loading="lazy">
         </div>
-        <h3>Watch-first, with iPhone</h3>
-        <p>Built for the Apple Watch, with a full iPhone companion that uses the very same scoring engine.</p>
       </div>
-      <div class="feature">
-        <div class="ico">
-          <svg viewBox="0 0 24 24" fill="none" stroke="#1a75d2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M4 10a8 8 0 0 1 13.5-4.5L20 8"/>
-            <path d="M20 14a8 8 0 0 1-13.5 4.5L4 16"/>
-            <path d="M20 4v4h-4M4 20v-4h4"/>
-          </svg>
-        </div>
-        <h3>Stays in sync</h3>
-        <p>Settings and match history sync automatically between your iPhone and Apple Watch.</p>
-      </div>
-      <div class="feature">
-        <div class="ico">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <defs>
-              <linearGradient id="heart" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="#fd4a7a"/><stop offset="1" stop-color="#e51a45"/>
-              </linearGradient>
-            </defs>
-            <path d="M12 21s-6.7-4.3-9-8.7C1.4 8.7 3 5.3 6.3 5.3c1.9 0 3 1.1 3.7 2.1.7-1 1.8-2.1 3.7-2.1 3.3 0 4.9 3.4 3.3 7C18.7 16.7 12 21 12 21z" fill="url(#heart)"/>
-          </svg>
-        </div>
-        <h3>Health &amp; privacy</h3>
-        <p>Optional workout with live heart rate. No account, no ads, no tracking - everything stays on your device.</p>
-      </div>
-    </div>
+    </section>
 
-    <div class="btns">
-      <a class="btn alt" href="privacy.html">Privacy</a>
-      <a class="btn alt" href="support.html">Support</a>
-      <a class="btn alt" data-mail href="#">Contact</a>
-    </div>
+    <section class="section" id="sports">
+      <div class="split reverse">
+        <div class="split-text">
+          <p class="eyebrow">Seven sports</p>
+          <h2>Tennis is not the only sport.</h2>
+          <p>Badminton, padel, pickleball, squash, table tennis and beach volleyball get the same first-class treatment as tennis - with their own rules, not a tennis counter under a different name.</p>
+          <div class="sports">
+            <span class="sport tennis"><span>Tennis</span></span>
+            <span class="sport padel"><span>Padel</span></span>
+            <span class="sport badminton"><span>Badminton</span></span>
+            <span class="sport pickleball"><span>Pickleball</span></span>
+            <span class="sport tabletennis"><span>Table Tennis</span></span>
+            <span class="sport squash"><span>Squash</span></span>
+            <span class="sport beach"><span>Beach Volleyball</span></span>
+          </div>
+        </div>
+        <img class="phone" src="shots/home.jpg" alt="Tally Court home screen with the sport list and the Start button" width="720" height="1564" loading="lazy">
+      </div>
+    </section>
 
-    <footer>
-      &copy; 2026 Tally Court &middot; <a data-mail="text" href="#">email</a> &middot;
-      <a href="privacy.html">Privacy</a> &middot; <a href="support.html">Support</a>
-    </footer>
-  </div>
+    <section class="section" id="features">
+      <div class="section-head">
+        <p class="eyebrow">Everything you need</p>
+        <h2>Just the counting, done properly.</h2>
+        <p>No account, no setup, no clutter. Pick a sport, pick who serves, play.</p>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M12 4v16"/><path d="M3 12h18"/></svg></div>
+          <h3>Rules that fit the sport</h3>
+          <p>Deuce or no-ad, tiebreak and match tiebreak for tennis and padel. Points to 11, 15, 21 or 25, win-by margin and an optional cap for the rally sports. Best of 1, 3 or 5.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <h3>Serve and side, settled</h3>
+          <p>Pick who serves first or let a coin flip decide. The serving side and court are marked, with an optional changeover hint at the end of a set.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 010 12H8"/></svg></div>
+          <h3>Undo, and change your mind</h3>
+          <p>One tap takes the last point back. Change the rules mid-match and the whole match is recounted, so a wrong setting never costs you the score.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></svg></div>
+          <h3>History and statistics</h3>
+          <p>Every match is saved. Win rate, points, longest streak and time on court, overall and per sport.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10a8 8 0 0113.5-4.5L20 8"/><path d="M20 14a8 8 0 01-13.5 4.5L4 16"/><path d="M20 4v4h-4M4 20v-4h4"/></svg></div>
+          <h3>iPhone and Watch in sync</h3>
+          <p>Settings and match history move between your devices on their own. Count on the Watch, look at the numbers on the iPhone.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 010 18"/><path d="M12 3a14 14 0 000 18"/></svg></div>
+          <h3>Six languages</h3>
+          <p>English, German, French, Italian, Spanish and Portuguese, following whatever your iPhone and Watch are set to.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="band-inner">
+        <p class="eyebrow">Privacy</p>
+        <h2>Your matches stay on your devices.</h2>
+        <p>There is no account and no server. Scores, history and settings live on your iPhone and Apple Watch and sync straight between them. Nothing is collected, nothing is sold.</p>
+        <div class="pills">
+          <span class="pill">No account</span>
+          <span class="pill">No tracking</span>
+          <span class="pill">No ads</span>
+          <span class="pill">Data not collected</span>
+        </div>
+        <p><a href="privacy.html">Read the privacy policy</a></p>
+      </div>
+    </section>
+
+    <section class="section cta">
+      <h2>Ready for the <span class="gradient">next match?</span></h2>
+      <p class="lead">Tally Court is free on the App Store. Questions and ideas are welcome by email.</p>
+      <div class="actions">
+        <a class="button button-primary" href="https://apps.apple.com/app/id6776566859">
+          <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M11.18 8.46c.02-1.49 1.22-2.2 1.27-2.24-.69-1.02-1.77-1.16-2.15-1.18-.92-.09-1.79.54-2.25.54-.46 0-1.18-.53-1.94-.51-1 .01-1.92.58-2.43 1.47-1.04 1.8-.27 4.46.75 5.92.5.71 1.09 1.51 1.86 1.48.75-.03 1.03-.48 1.93-.48.9 0 1.16.48 1.95.46.81-.01 1.32-.73 1.81-1.45.57-.83.81-1.63.82-1.67-.02-.01-1.57-.6-1.59-2.39zM9.7 4.03c.41-.5.69-1.19.61-1.88-.59.02-1.31.39-1.74.89-.38.44-.72 1.15-.63 1.82.66.05 1.34-.33 1.76-.83z"/></svg>
+          Download on the App Store
+        </a>
+        <a class="button button-secondary" href="support.html">Get support</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>&copy; 2026 Tally Court &middot; <a data-mail="text" href="#">email</a></p>
+      <p>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="support.html">Support</a>
+        <a href="https://apps.apple.com/app/id6776566859">App Store</a>
+      </p>
+    </div>
+  </footer>
   <script src="mail.js"></script>
 </body>
 </html>

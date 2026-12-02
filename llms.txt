@@ -8,6 +8,8 @@
 - Tennis and padel: sets, tiebreaks, no-ad
 - Badminton, pickleball, squash, table tennis, beach volleyball: points, win-by, cap
 - Watch-first, with an iPhone companion that uses the same scoring engine
+- Match history plus statistics: win rate, points, longest streak and time on court, overall and per sport
+- Rules can be changed mid-match; the match is recounted with the new settings
 - Settings and match history sync between iPhone and Apple Watch
 - Optional workout with live heart rate via Apple Health
 - No account, no ads, no tracking, no data collected

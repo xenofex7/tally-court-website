@@ -19,7 +19,7 @@ Public companion website for the Tally Court app (a racket and rally sport score
 
 ## Pages
 
-- **Landing** (`index.html`) - presents the app with screenshots and feature highlights
+- **Landing** (`index.html`) - dark product landing page: hero, Apple Watch and sports sections, feature cards, privacy band
 - **Privacy** (`privacy.html`) - the app's privacy policy ("data not collected")
 - **Support** (`support.html`) - quick tips and contact
 - **Not found** (`404.html`) - served by GitHub Pages for unknown paths, uses absolute `/tally-court-website/` links
@@ -40,7 +40,7 @@ Open `http://localhost:4173` in your browser. Any static file server works; Pyth
 
 - **Deploy:** push to `main` - GitHub Pages serves the repo root automatically and the live site updates within a minute.
 - **Contact email:** assembled from parts in `mail.js` to deter scraping bots; change the `addr` value there to update it everywhere.
-- **Screenshots:** the phone images in `shots/` are the 6.9" App Store screenshots from the app repo (`store/screenshots/iphone-6.9/`), resized to 720px wide and saved as JPG. 720px covers the 300px display size on Retina screens.
+- **Screenshots:** the phone images in `shots/` are the 6.9" App Store screenshots from the app repo, resized to 720px wide and saved as JPG (720px covers the 300px display size on Retina screens). The watch images are the Apple Watch App Store screenshots copied unchanged at their native 368x448.
 
 ### Commit convention
 
